@@ -71,7 +71,7 @@ A simple and user-friendly **Todo List desktop application** built with **C# and
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/ahmed-aboalazayem/SimpleTodoList.git
+   git clone https://github.com/ahmed-aboalazayem/Simple-Todo-List-Project-WinForms
    ```
 
 2. Navigate to the project directory:
